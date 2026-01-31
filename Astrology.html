@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AstroVerse | Know Your Zodiac</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./Astrology.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>AstroVerse 🔮</h1>
+    <p>Discover your zodiac sign & destiny</p>
+
+    <form id="astroForm">
+        <div class="input-group">
+            <input type="text" id="name" placeholder="Enter Name" required>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="surname" placeholder="Enter Surname" required>
+        </div>
+
+        <div class="input-group">
+            <input type="number" id="day" placeholder="Birth Day (1-31)" required>
+        </div>
+
+        <div class="input-group">
+            <input type="number" id="month" placeholder="Birth Month (1-12)" required>
+        </div>
+
+        <div class="input-group">
+            <input type="number" id="year" placeholder="Birth Year" required>
+        </div>
+
+        <button type="submit">Reveal My Horoscope</button>
+    </form>
+    <div class="result" id="result"></div>
+</div>
+<script src="./Astrology.js"></script>
+</body>
+</html>
